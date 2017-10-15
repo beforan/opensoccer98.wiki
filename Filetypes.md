@@ -1,0 +1,100 @@
+This page is an overview for the filetypes found on the FIFA 98 disc.
+
+The following directories are ignored as they are (or shouldn't be?) of interest to the actual game.
+
+- `AUTORUN`
+- `DIRECTX5`
+- `INSTALL`
+- `SETUP`
+
+Additionally some files in the root of the disc are of no interst to the game itself:
+
+- `AUTORUN.EXE`
+- `AUTORUN.INF`
+- `INSTALL.SKU`
+- `AUTORUN.TRE`
+
+## PBK
+
+## BNK
+
+## CRD
+
+## ASF
+
+These appear to be standard `.asf` audio files - at least standard enough that Media Player Classic can play them without any help. The iconic Blur and Crystal Method tracks are contained within.
+
+## HDR
+
+## INF
+
+Annoyingly, not a text-based Windows Information file.
+
+## DAT
+
+seen everywhere with `VER.DAT`...
+
+## CFG
+
+config files, probably only for network stuff? in the `COMM` folder. Binary, sadly.
+
+## TBI
+
+## MO
+
+## W
+
+## WE
+
+## WF
+
+## WG
+
+## WI
+
+## WJ
+
+## WS
+
+Note to self: are these `Wx` files language related, where `x` is a letter for language?
+
+## DBI
+
+## BIN
+
+## VIV
+
+## ALL
+
+## PAK
+
+## BIG
+
+A common EA archive format, used in many games in the 90's and 00's. Simple binary structure, easily decoded.
+
+## FSH
+
+A common EA image archive format? Seems to have been used in several EA Sports games. An editor is available which seems to work for the FIFA 98 files.
+
+## DCT
+
+A common EA "video format". Really it's a custom header with Sony MDEC video and ASF audio tracks. MPC-HC couldn't play the MDEC by itself, so will need to learn how to decode that, but hey, PSX emulators exist, so I imagine it's fairly well documented.
+
+## DLL
+
+Windows Dynamic Link Library. The only one of significance to the game should be `EACSND.DLL`.
+
+## ICO
+
+Standard Icon.
+
+## EXE
+
+The game executable.
+
+## No extension
+
+The following files have no extension:
+
+- `AUDIO/CRWD/CROWD`
+- `COMMON/AUDATA`
