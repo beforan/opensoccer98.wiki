@@ -16,6 +16,8 @@ Additionally some files in the root of the disc are of no interst to the game it
 
 ## PBK
 
+These look like encoded `BIG` files. The FIFA98 PBK's seem to have a padded start, with several zero bytes before the `BIGF` header. However the rest of the header does't seem as clear as regular BIG files (can't spot the TOC filenames anywhere), so I assume they're encoded somehow.
+
 ## BNK
 
 ## CRD
