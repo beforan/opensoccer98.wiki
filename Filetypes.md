@@ -20,6 +20,8 @@ These look like encoded `BIG` files. The FIFA98 PBK's seem to have a padded star
 
 ## BNK
 
+Have a 4 byte header `BNKl`. Assuming for onw they Bink video files, often with only an audio track.
+
 ## CRD
 
 ## ASF
