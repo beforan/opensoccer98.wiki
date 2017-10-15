@@ -32,7 +32,13 @@ Annoyingly, not a text-based Windows Information file.
 
 ## DAT
 
-seen everywhere with `VER.DAT`...
+### `VER.DAT`
+
+These are dotted around the place. They're binary files that contain a simple character string:
+
+`$FIFAVER$Vx-y-z` where `x`, `y` and `z` are numbers.
+
+They seem to version assets? But the versions differ from asset folder to folder on my retail disc.
 
 ## CFG
 
