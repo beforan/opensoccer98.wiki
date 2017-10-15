@@ -24,15 +24,19 @@ Have a 4 byte header `BNKl`. Assuming for onw they Bink video files, often with 
 
 ## CRD
 
+4 byte header `CRDl`.
+
 ## ASF
 
 These appear to be standard `.asf` audio files - at least standard enough that Media Player Classic can play them without any help. The iconic Blur and Crystal Method tracks are contained within.
 
 ## HDR
 
+This appears to be an encoded `BIG` file.
+
 ## INF
 
-Annoyingly, not a text-based Windows Information file.
+Annoyingly, not a text-based Windows Information file. However seems to be very minimal as a binary file. Some nonsense bytes and then a version string? in the form `Vx-y-z` like the `VER.DAT` files.
 
 ## DAT
 
