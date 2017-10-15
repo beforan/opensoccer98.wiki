@@ -95,17 +95,29 @@ etc.
 
 ## VIV
 
+looks like a legit `BIG` file with a different extension. My BIG decoder is happy with it, contains `FMT` files...
+
+## FMT
+
 ## ALL
 
+Looks like an encoded `BIG` file. Nonsense before the 4 byte identifier, but I can make out fragmented filenames near the start e.g. `arro.fs..h` sure looks like it should be an `.fsh` file...
+
 ## PAK
+
+Some of them have the `BIGF` identifier hanging around, but again they seem to be encoded.
 
 ## BIG
 
 A common EA archive format, used in many games in the 90's and 00's. Simple binary structure, easily decoded.
 
+## PC
+
+Found in some of the archive files. I suspect these are 3d model data.
+
 ## FSH
 
-A common EA image archive format? Seems to have been used in several EA Sports games. An editor is available which seems to work for the FIFA 98 files.
+A common EA image archive format? Seems to have been used in several EA Sports games. An editor is available which seems to work for the FIFA 98 files. Seem to have been made in XSI (Autodesk) SOFTIMAGE.
 
 ## DCT
 
