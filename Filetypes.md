@@ -34,6 +34,15 @@ These appear to be standard `.asf` audio files - at least standard enough that M
 
 This appears to be an encoded `BIG` file.
 
+On further inspection, it's a "Header" file for a multipart BIG.
+
+- The HDR contains just the TOC, but seemingly no filenames.
+- The associated PBK is the data this header is for.
+- There may be an additional PBK? not sure what for.
+
+e.g. `PHRS.HDR` `PHRS.PBK` `TYPE.PBK` seem to all be linked
+
+
 ## INF
 
 Annoyingly, not a text-based Windows Information file. However seems to be very minimal as a binary file. Some nonsense bytes and then a version string? in the form `Vx-y-z` like the `VER.DAT` files.
