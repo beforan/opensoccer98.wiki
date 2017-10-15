@@ -54,7 +54,11 @@ config files, probably only for network stuff? in the `COMM` folder. Binary, sad
 
 ## TBI
 
+Think this is just the one file: `AISEQS.TBI`. AI Sequences, maybe? Weird file format though, maybe opcodes?
+
 ## MO
+
+This it's just the one file: `ANIM.MO`. Presumably animation data. Might be a `BIG` file in disguise.
 
 ## W
 
@@ -74,7 +78,20 @@ Note to self: are these `Wx` files language related, where `x` is a letter for l
 
 ## DBI
 
+Localised string resource files, of a sort. These are all "FCDB" files, which seems to be "Football Club DataBase". There's one for each language on the disc (corresponds to other language related files). Contains strings of all the teams, and groupings (e.g. International regions, or club leagues).
+
+"FCDBP" seems to contain player names in a similar manner. Strangely there are only English and Japanese files for these though.
+
 ## BIN
+
+Lots of strings! There are files for each language. Basically string resources for throughout the game. e.g.
+
+- "Disk error, Settings not saved."
+- "Not enough memory to run FIFA RTWC '98. Please make sure you have enough memory for system swap file."
+- "%s is declared the Winner."
+- "Sorry, %s can no longer Qualify for the Final Round of The World Cup."
+
+etc.
 
 ## VIV
 
