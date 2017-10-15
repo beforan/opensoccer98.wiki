@@ -107,4 +107,14 @@ The game executable.
 The following files have no extension:
 
 - `AUDIO/CRWD/CROWD`
+  - This appears to be some inadvertently saved output from a developer's command line...
+  - it's plain text and reads:
+```
+
+ Volume in drive C is COMM       
+ Volume Serial Number is 3441-1201
+ Directory of C:\fifa98.pc\source\audio\crwd
+
+                      137,363,456 bytes free
+```
 - `COMMON/AUDATA`
