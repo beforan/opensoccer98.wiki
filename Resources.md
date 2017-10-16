@@ -30,3 +30,9 @@ http://sportsgoal.com/fed98/index.php
 ## Cheat reference
 
 http://www.cheatcc.com/pc/fifa98.html
+
+## QuickBMS
+
+http://aluigi.altervista.org/quickbms.htm
+
+Really we should use this for processing asset archives and stuff
