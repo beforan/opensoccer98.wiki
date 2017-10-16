@@ -26,3 +26,7 @@ Its comments contain some structural info on BIG files.
 ## Asset info
 
 http://sportsgoal.com/fed98/index.php
+
+## Cheat reference
+
+http://www.cheatcc.com/pc/fifa98.html
