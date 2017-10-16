@@ -12,6 +12,8 @@ http://forums.nba-live.com/downloads.php?cat=3
 - http://www.digipres.org/formats/sources/ffw/formats/
 - https://wiki.multimedia.cx/index.php/PlayStation_Motion_Decoder
 - https://wiki.multimedia.cx/index.php/Electronic_Arts_Formats_(2)
+- http://wiki.xentax.com/index.php/EA_BIG_BIGF_Archive
+- https://chipgw.com/2014/12/19/the-big-file-format/
 
 ## bigdecoder.py
 
