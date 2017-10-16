@@ -22,3 +22,7 @@ The python script my dotnet BIG decoder is based on
 https://gist.github.com/EmilHernvall/953967
 
 Its comments contain some structural info on BIG files.
+
+## Asset info
+
+http://sportsgoal.com/fed98/index.php
